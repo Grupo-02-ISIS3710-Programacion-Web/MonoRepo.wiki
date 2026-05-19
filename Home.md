@@ -1,7 +1,7 @@
 Welcome to the MonoRepo wiki!
 ## Retrospectiva
 
-- [Retrospectiva entrega 2](https://github.com/Grupo-02-ISIS3710-Programacion-Web/MonoRepo/wiki/Retrospectivas-Entrega-2)
+- [Retrospectiva entrega 2](Retrospectivas-Entrega-2)
 
 # Historias de Usuario — Índice
 
