@@ -21,9 +21,9 @@ A continuación se presenta el índice de las historias de usuario desarrolladas
 ---
 
 ## Distribucion de carga (3 integrantes x 3 HU)
-- [ ] **Mateo Cante Garzón:** HU-01, HU-02, HU-03 (cuenta y perfil).
-- [ ] **Diego Alejandro Munévar Pérez:** HU-04, HU-05, HU-09 (rutinas y comunidad).
-- [ ] **Manuela Lovera Lozano:** HU-06, HU-07, HU-08 (detalle de producto y descubrimiento).
+- [x] **Mateo Cante Garzón:** HU-01, HU-02, HU-03 (cuenta y perfil).
+- [x] **Diego Alejandro Munévar Pérez:** HU-04, HU-05, HU-09 (rutinas y comunidad).
+- [x] **Manuela Lovera Lozano:** HU-06, HU-07, HU-08 (detalle de producto y descubrimiento).
 
 ---
 
