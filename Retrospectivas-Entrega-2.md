@@ -15,3 +15,7 @@
 
 
 ## Mateo
+
+La entrega fue la verdad curiosa tanto por la facilidad de algunas partes como por los desafíos que presentó. Primero trabajamos en el frontend y luego pasamos al backend, área en la que me siento más confiado. Sin embargo, conectar ambas partes me tomó mucho tiempo, ya que tuve que entender no solo la estructura de mi trabajo, sino también la de mis compañeros para poder integrar todo correctamente. A veces no sabía exactamente qué hacía un espacio en el frontend o hacia qué componentes se dirigía, por lo que entender la estructura completa del proyecto terminó siendo un proceso largo.
+
+- A manera general, aunque fue tedioso y estresante en su momento, aprendí demasiado de un área que me gusta generalmente
